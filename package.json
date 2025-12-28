@@ -1,0 +1,14 @@
+{
+  "name": "orion-ds-root",
+  "version": "0.0.0",
+  "private": true,
+  "description": "Orion Design System Monorepo",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev": "npm run dev --workspaces --if-present"
+  },
+  "author": "AndisKush"
+}
